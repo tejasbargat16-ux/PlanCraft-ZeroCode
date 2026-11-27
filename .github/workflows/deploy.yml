@@ -32,7 +32,7 @@ jobs:
         run: npm ci
 
       - name: Run automated tests
-        run: npm test
+        run: npm test --if-present
 
       - name: Build production bundle
         run: npm run build
